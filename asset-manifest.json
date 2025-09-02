@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ENSAF-CHESS/static/css/main.9ce0d2b7.css",
+    "main.js": "/ENSAF-CHESS/static/js/main.a99b54b9.js",
+    "static/js/453.9c2b9bf5.chunk.js": "/ENSAF-CHESS/static/js/453.9c2b9bf5.chunk.js",
+    "index.html": "/ENSAF-CHESS/index.html",
+    "main.9ce0d2b7.css.map": "/ENSAF-CHESS/static/css/main.9ce0d2b7.css.map",
+    "main.a99b54b9.js.map": "/ENSAF-CHESS/static/js/main.a99b54b9.js.map",
+    "453.9c2b9bf5.chunk.js.map": "/ENSAF-CHESS/static/js/453.9c2b9bf5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9ce0d2b7.css",
+    "static/js/main.a99b54b9.js"
+  ]
+}
